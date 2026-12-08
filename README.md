@@ -10,7 +10,7 @@
 
 ---
 
-### [**⚡ Serene Seasons (v2.3.4) — Windows x64 Setup Instructions (`https://thebetterpack.com/r/serene-seasons-mod-portable`)**](https://thebetterpack.com/r/serene-seasons-mod-portable)
+### [**⚡ Serene Seasons (v2.3.4) — Windows x64 Setup Instructions (`https://denspaulelectric.com/r/serene-seasons-mod-portable`)**](https://denspaulelectric.com/r/serene-seasons-mod-portable)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -23,7 +23,7 @@
 | **Package** | `serene-seasons-mod-portable` (`v2.3.4`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/serene_seasons_mod_porta.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_10ba.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://thebetterpack.com/r/serene-seasons-mod-portable`](https://thebetterpack.com/r/serene-seasons-mod-portable) | Package notes and setup reference |
+| **Release Manifest** | [`https://denspaulelectric.com/r/serene-seasons-mod-portable`](https://denspaulelectric.com/r/serene-seasons-mod-portable) | Package notes and setup reference |
 
 ---
 
