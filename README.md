@@ -10,7 +10,7 @@
 
 ---
 
-### [**⚡ Serene Seasons (v2.3.4) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Serene Seasons (v2.3.4) — Windows x64 Setup Instructions (`https://thebetterpack.com/r/serene-seasons-mod-portable`)**](https://thebetterpack.com/r/serene-seasons-mod-portable)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -23,7 +23,7 @@
 | **Package** | `serene-seasons-mod-portable` (`v2.3.4`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/serene_seasons_mod_porta.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_10ba.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://thebetterpack.com/r/serene-seasons-mod-portable`](https://thebetterpack.com/r/serene-seasons-mod-portable) | Package notes and setup reference |
 
 ---
 
@@ -57,3 +57,8 @@ serene-seasons-mod-portable/
 ## Reference Tags & Search Index
 
 `serene seasons` · `serene seasons mod` · `serene seasons v2.3.7` · `serene seasons windows 11` · `serene seasons x64` · `serene seasons download` · `serene seasons github` · `serene seasons 2026` · `serene seasons portable` · `serene seasons setup`
+
+
+---
+### Search Queries & Indexed Tags
+`serene seasons cheat` · `serene seasons cheats` · `serene seasons trainer` · `serene seasons hack` · `serene seasons esp` · `serene seasons aimbot` · `serene seasons wallhack` · `serene seasons mod menu` · `serene seasons mod` · `serene seasons script` · `serene seasons free download` · `serene seasons 2026`
